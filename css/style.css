@@ -1,0 +1,87 @@
+:root {
+  --mint: #08776d;
+  --line: #dfe8e7;
+}
+
+* { box-sizing: border-box; }
+
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 5vh 16px;
+  background: #fff;
+  color: #163537;
+  font: 14px/1.55 Arial, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  word-break: keep-all;
+}
+
+.paper {
+  max-width: 580px;
+  margin: 0 auto;
+  padding: 24px 32px 38px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 5px 20px #153b3510;
+  text-align: center;
+}
+
+.logo { display: block; object-fit: contain; }
+
+.puppy {
+  display: block;
+  width: 124px;
+  height: 124px;
+  margin: 8px auto 16px;
+  object-fit: contain;
+}
+
+h1 { margin: 0; font-size: 28px; letter-spacing: -1px; }
+
+p {
+  margin: 15px 0 22px;
+  color: #000;
+  font-weight: 700;
+  line-height: 1.8;
+  white-space: pre-line;
+}
+
+dl, dd { margin: 0; }
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid #e2eceb;
+}
+
+.row dd { font-weight: 700; }
+
+.eta {
+  padding: 12px;
+  border-radius: 8px;
+  background: #effaf7;
+  color: #096e62;
+}
+
+button {
+  margin-top: 24px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--mint);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover { filter: brightness(.96); }
+button:disabled { opacity: .6; cursor: default; }
+button:focus-visible { outline: 3px solid #66bfb4; outline-offset: 2px; }
+
+.checked { min-height: 22px; margin-top: 12px; }

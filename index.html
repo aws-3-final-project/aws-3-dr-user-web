@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>VitaPet · 서비스 안내</title>
+    <!-- 오류 문서로도 쓰이므로 하위 경로에서도 열리도록 절대 경로를 사용한다 -->
+    <link rel="icon" href="/images/vitapet.webp">
+    <link rel="preload" as="image" href="/images/smile.webp">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js" defer></script>
+  </head>
+  <body>
+    <main class="paper">
+      <img class="logo" src="/images/vitapet.webp" alt="VitaPet" width="187" height="68">
+      <img class="puppy" id="puppy" src="/images/puppy.webp" alt="눈물을 흘리며 미안해하는 강아지" width="124" height="124">
+
+      <div aria-live="polite">
+        <h1 id="title">서비스를 복구하고 있어요</h1>
+        <p id="message">일시적인 장애로 병원 검색과 예약이 어렵습니다.
+이용에 불편을 드려 죄송합니다.</p>
+      </div>
+
+      <dl id="details" hidden>
+        <div class="row"><dt>서비스 상태</dt><dd id="state"></dd></div>
+        <div class="row"><dt>장애 발생 시각</dt><dd id="started"></dd></div>
+        <div class="row eta" id="eta-row"><dt>예상 복구 시각</dt><dd id="eta"></dd></div>
+        <div class="row"><dt id="updated-label">최근 업데이트</dt><dd id="updated"></dd></div>
+      </dl>
+
+      <button type="button" id="check"><span aria-hidden="true">↻　</span>서비스 상태 다시 확인</button>
+      <div class="checked" id="checked" role="status"></div>
+    </main>
+  </body>
+</html>
